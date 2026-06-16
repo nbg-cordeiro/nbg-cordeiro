@@ -1,4 +1,4 @@
-# Olá, eu sou o João! 🦆🦆🦆
+# Olá, eu sou o João!
 
   Sou estudante de Engenharia de Software na Universidade de Brasília (UnB),
 
@@ -15,7 +15,7 @@
   <br>    [Repositório de Algoritmos](https://github.com/nbg-cordeiro/Algoritmos)
   <br><br>
 
-  ### Coisinhas que eu sei:
+  ### Tecnologias:
   ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
   ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
   <br>
