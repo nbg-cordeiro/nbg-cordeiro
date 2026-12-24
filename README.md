@@ -20,7 +20,7 @@ Gosto de desenvolver soluções para problemas reais, cuidando do back-end e da 
 
 - Desenvolvendo o **Umbra**, uma plataforma web de fichas para RPG em Java e Spring Boot
 - Estudando **desenvolvimento web**
-- Iniciando pesquisa sobre a relação entre **qualidade de código e cobertura testes**
+- Iniciando pesquisa sobre a relação entre **qualidade de código e cobertura de testes**
 - Ministro seminários de computação no **PICME**, como Teoria dos Grafos aplicada
 - Medalhista nacional da **OBMEP**
 
@@ -62,7 +62,7 @@ Implementação de funcionalidades, revisões de código e testes em projetos de
   <img alt="JUnit" title="JUnit" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/junit/junit-original.svg">
   <img alt="Flask" title="Flask" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg">
   <img alt="Pytest" title="Pytest" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg">
-
+</p>
 <p align="center">
   <img alt="MySQL" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
   <img alt="PostgreSQL" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
@@ -79,5 +79,5 @@ Implementação de funcionalidades, revisões de código e testes em projetos de
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=nbg-cordeiro&show_icons=true&include_all_commits=true&theme=dracula&hide_border=true" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nbg-cordeiro&layout=compact&langs_count=7&theme=dracula&hide_border=true" alt="Linguagens mais usadas">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nbg-cordeiro&layout=compact&langs_count=6&hide=smarty,makefile&theme=dracula&hide_border=true" alt="Linguagens mais usadas">
 </p>
